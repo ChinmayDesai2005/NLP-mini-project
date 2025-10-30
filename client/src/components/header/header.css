@@ -1,0 +1,23 @@
+.header {
+  text-align: center;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-title {
+  font-weight: 800;
+}
+
+.header-names {
+  font-size: 1rem;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* .header:nth-child(1) {
+  font-weight: 800;
+} */
